@@ -6,7 +6,7 @@ San Francisco Bay Area · [LinkedIn](https://linkedin.com/in/harilakshmanan)
 
 > *"Trust the model's reasoning, never its authority. Evidence over narrative."*
 
-I build and audit autonomous AI systems—focusing on evaluation integrity, reward-hacking diagnosis, deterministic safety gates, and turning frontier capabilities into governed production workflows. Currently **AI Product Lead (AI Transformation)** at Intuit Credit Karma (11 years from Series C through Intuit acquisition; previously Associate Director of Product scaling paid growth from $30M to $330M+ annual revenue at 130M+ member scale).
+I build and audit autonomous AI systems—focusing on evaluation integrity, reward-hacking diagnosis, deterministic safety gates, and turning frontier capabilities into governed production workflows. Currently **AI Product Lead (AI Transformation)** at Intuit Credit Karma (11 years from Series C through Intuit acquisition; previously Associate Director of Product scaling member and revenue growth at 130M+ member scale).
 
 ---
 
